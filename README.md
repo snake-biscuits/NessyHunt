@@ -1,7 +1,7 @@
 # Nessy Hunt
 A **SINGLEPLAYER** "Prop Hunt" mod for Titanfall 2
 
-> Titanfall 2 relies on servers operated by Respawn / EA
+> Titanfall 2 relies on servers operated by Respawn / EA  
 > As such, multiplayer mods (especially custom gamemodes) are not yet possible
 
 
@@ -19,7 +19,7 @@ This mod is mounted with Icepick
 
 
 ## Usage
-[Install](Installation) Nessy Hunt with Icepick  
+[Install](#Installation) Nessy Hunt with Icepick  
 For a gameplay guide see: [GUIDE.md](./GUIDE.md)
 <!-- TODO: hints / location guide -->
 
