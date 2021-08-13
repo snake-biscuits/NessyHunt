@@ -1,0 +1,20 @@
+{ 
+  "ApiId": "prophunt",
+  "Name": "Nessy Hunt",
+  "Description": "Trancend Human, Become Nessy.",
+  "Authors": [ 
+    "b!scuit#3659"
+  ],
+  "Contacts": [
+    "haveanotherbiscuit@gmail.com"
+  ],
+  "Version": "0.1",
+  "CustomScripts": [
+    {
+      "Path": "prophunt.nut",
+      "RunOn": "SERVER || CLIENT",
+      "ClientCallback": "clientInit",
+      "ServerCallback": "serverInit"
+    }
+  ]
+}
