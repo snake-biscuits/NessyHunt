@@ -1,11 +1,15 @@
 # Nessy Hunt
+
 A **SINGLEPLAYER** "Prop Hunt" mod for Titanfall 2
 
-> Titanfall 2 relies on servers operated by Respawn / EA  
+> Titanfall 2 relies on servers operated by Respawn / EA
 > As such, multiplayer mods (especially custom gamemodes) are not yet possible
 
+<!-- TODO: Northstar Exists Now -->
 
-## Installation  
+
+## Installation
+
 This mod is mounted with Icepick
 
  1. Download and Run [Icepick](https://titanfallmods.com/)
@@ -19,19 +23,25 @@ This mod is mounted with Icepick
 
 
 ## Usage
-[Install](#Installation) Nessy Hunt with Icepick  
+
+[Install](#Installation) Nessy Hunt with Icepick
+
 For a gameplay guide see: [GUIDE.md](./GUIDE.md)
 <!-- TODO: hints / location guide -->
 
 
 ## Thanks
- * [Will "McSimp" Donohone](https://github.com/McSimp) & [James Wilkinson](https://github.com/JamesWilko) - Icepick Devs
- * [Taskinoz](https://github.com/taskinoz) - Letting me use their mods for reference (they're fun! check them out!)
- <!--
- * Helpful Modding Discords
- * Other Modders (BobTheBob, Zool, KralRindo etc.)
- * Nessy locations guide
- -->
+
+ * Icepick Devs
+   - [Will "McSimp" Donohone](https://github.com/McSimp)
+   - [James Wilkinson](https://github.com/JamesWilko)
+ * Other Modders
+   - BobTheBob
+   - EladNLG
+   - Kral
+   - Taskinoz
+   - Zool
+ * TF2|SR Discord
 
 <!--
 ## Mod Recommendations
@@ -40,9 +50,5 @@ For a gameplay guide see: [GUIDE.md](./GUIDE.md)
  * Increased Difficulty mods
 
 ## Custom Maps
-No news yet on how to make / run custom maps...
-
-## Donate
-[Ko-fI](...)
-[Patreon](...)
+MRVN-Radiant
 -->
